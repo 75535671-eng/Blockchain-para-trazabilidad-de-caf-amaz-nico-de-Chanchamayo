@@ -1,10 +1,3 @@
--- PMV2: eventos de trazabilidad y variables del beneficio.
--- Solo crea tablas, índices y restricciones nuevas.
--- No altera, no actualiza y no elimina tablas ni datos del PMV1.
--- Puede ejecutarse de nuevo: si las tablas ya existen, no las vuelve a crear.
--- El backend autoriza cada operación. RLS queda activo y sin políticas,
--- igual que en el PMV1: el rol anónimo de Supabase no lee ni escribe estas tablas.
-
 CREATE TABLE IF NOT EXISTS eventos_trazabilidad (
   id UUID PRIMARY KEY,
   lote_id UUID NOT NULL,

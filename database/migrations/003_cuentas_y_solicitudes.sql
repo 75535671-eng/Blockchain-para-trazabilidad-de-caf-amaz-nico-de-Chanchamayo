@@ -1,7 +1,3 @@
--- Cuentas de productor y solicitudes de registro.
--- No borra datos. Las cuentas ya existentes quedan activas y sin cambio obligatorio de contraseña.
--- El backend autoriza cada operación. RLS queda activo sin políticas para la API pública de Supabase.
-
 ALTER TABLE usuarios
   ADD COLUMN IF NOT EXISTS estado VARCHAR(20) NOT NULL DEFAULT 'activa',
   ADD COLUMN IF NOT EXISTS debe_cambiar_password BOOLEAN NOT NULL DEFAULT FALSE;

@@ -4,7 +4,6 @@ export interface EvaluacionTrazabilidad extends EvaluacionModelo {
   decisionIntegracion: string;
 }
 
-/** Cifras de notebooks/poc_trazabilidad_prueba.py, ejecución local del 5 de noviembre de 2026. */
 export function evaluacionTrazabilidadPoc(): EvaluacionTrazabilidad {
   return {
     estado: 'NO_CONCLUYENTE',

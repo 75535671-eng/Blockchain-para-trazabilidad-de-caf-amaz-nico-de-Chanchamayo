@@ -1,6 +1,3 @@
--- Asegura la unicidad de DNI/RUC si la tabla se creó antes de esa restricción.
--- No borra datos. Si el documento ya está duplicado, esta sentencia fallará y hay que corregir esos registros antes.
-
 DO $$
 BEGIN
   IF NOT EXISTS (

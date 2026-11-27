@@ -1,13 +1,5 @@
 import { ConsultaDniPort, ResultadoConsultaDni } from '../../../application/ports/output/OutputPorts';
 
-/**
- * Consulta DNI o RUC en api.apis.net.pe.
- * El token vive en DNI_API_TOKEN y se envía como Authorization: Bearer.
- * Si falta la URL del tipo de documento o la llamada falla, el registro sigue en forma manual.
- *
- * DNI_API_URL y RUC_API_URL deben contener el marcador {documento}.
- * Se usa nombreCompleto, razonSocial o apellidos más nombres.
- */
 export class ConsultaDniAdapter implements ConsultaDniPort {
   constructor(
     private readonly config: { dniUrl: string; rucUrl: string; token: string },

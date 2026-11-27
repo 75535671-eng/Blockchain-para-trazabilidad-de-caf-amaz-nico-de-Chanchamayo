@@ -1,7 +1,3 @@
--- Las consultas de los adaptadores viven aquí.
--- El backend solo invoca el nombre de cada función.
--- Puede ejecutarse de nuevo. No borra filas ni cambia tablas.
-
 DROP FUNCTION IF EXISTS listar_eventos_lote(uuid[]);
 
 CREATE OR REPLACE FUNCTION listar_eventos_lote(lote_ids text[])

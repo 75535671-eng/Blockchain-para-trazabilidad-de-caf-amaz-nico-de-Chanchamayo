@@ -1,6 +1,3 @@
--- PMV2: el historial de un lote se consulta con una función almacenada.
--- Puede ejecutarse de nuevo. No borra eventos ni variables.
-
 CREATE OR REPLACE FUNCTION listar_eventos_lote(lote_ids uuid[])
 RETURNS TABLE (
   id uuid,

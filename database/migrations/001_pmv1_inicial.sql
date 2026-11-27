@@ -1,9 +1,3 @@
--- PMV1: esquema inicial para Supabase/PostgreSQL.
--- Aplicar en el SQL Editor del proyecto o con psql sobre DATABASE_URL.
--- No elimina tablas ni datos. Puede ejecutarse de nuevo sobre un esquema vacío o ya creado con este script.
--- El backend se conecta con el rol de base de datos y autoriza cada operación.
--- RLS queda activo sin políticas: la API pública de Supabase no lee ni escribe estas tablas.
-
 CREATE OR REPLACE FUNCTION set_updated_at()
 RETURNS TRIGGER
 LANGUAGE plpgsql

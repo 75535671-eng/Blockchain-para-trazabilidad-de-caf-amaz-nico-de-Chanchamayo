@@ -1,11 +1,3 @@
--- PMV2: referencia del anclaje de integridad de un evento.
--- Solo crea una tabla nueva. No altera eventos, variables ni tablas del PMV1.
--- Guarda hash, red, identificador de transacción y fecha. No guarda nombre,
--- documento ni otros datos del productor.
--- Puede ejecutarse de nuevo. RLS activo y sin políticas, igual que el resto.
--- Si se elimina el evento, la fila permanece con evento_id nulo: es el eslabón
--- ya escrito de la cadena de prueba y no se reescribe.
-
 CREATE TABLE IF NOT EXISTS referencias_anclaje (
   id UUID PRIMARY KEY,
   evento_id UUID,

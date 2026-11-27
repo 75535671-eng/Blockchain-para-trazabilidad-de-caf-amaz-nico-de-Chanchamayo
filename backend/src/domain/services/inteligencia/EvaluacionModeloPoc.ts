@@ -19,7 +19,6 @@ export interface EvaluacionModelo {
   limitaciones: string[];
 }
 
-/** Cifras de notebooks/poc_calidad_prueba.py. Los coeficientes viven en modelo-prueba.json. */
 export function evaluacionModeloPoc(): EvaluacionModelo {
   return {
     estado: 'NO_CONCLUYENTE',

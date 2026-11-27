@@ -12,7 +12,6 @@ export class Lote {
     readonly cantidad: CantidadKg,
     readonly variedad: string,
     readonly observaciones: string | null,
-    /** Valor inicial del PMV1. PMV2 puede incorporar otros estados sin cambiar esta entidad. */
     readonly estado: 'REGISTRADO',
     readonly createdAt: Date,
   ) {}

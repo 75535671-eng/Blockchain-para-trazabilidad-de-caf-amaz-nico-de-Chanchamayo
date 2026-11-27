@@ -1,8 +1,3 @@
--- Historial mínimo de eliminaciones de productores.
--- Solo guarda la fecha, el administrador responsable y el identificador del productor.
--- No conserva nombre, documento, contraseña ni datos de parcelas o lotes.
--- No borra datos existentes.
-
 CREATE TABLE IF NOT EXISTS auditoria_eliminaciones (
   id UUID PRIMARY KEY,
   administrador_id UUID NOT NULL,

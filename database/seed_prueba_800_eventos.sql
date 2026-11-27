@@ -1,5 +1,3 @@
--- Carga de prueba: 20 productores, 40 parcelas, 200 lotes y 800 eventos.
--- Idempotente para los códigos CHNY-2026-VID.
 BEGIN;
 DELETE FROM variables_productivas WHERE lote_id IN (SELECT id FROM lotes WHERE codigo LIKE 'CHNY-2026-VID%');
 DELETE FROM eventos_trazabilidad WHERE lote_id IN (SELECT id FROM lotes WHERE codigo LIKE 'CHNY-2026-VID%');

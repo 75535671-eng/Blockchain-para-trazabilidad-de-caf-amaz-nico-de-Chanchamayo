@@ -1,8 +1,3 @@
--- PMV2: predicciones de calidad que produzca un modelo validado.
--- Solo crea una tabla nueva. No altera ni borra tablas del PMV1 ni de la migración 005.
--- No inserta resultados. La tabla permanece vacía mientras no exista un modelo integrado.
--- RLS activo y sin políticas, igual que el resto del esquema.
-
 CREATE TABLE IF NOT EXISTS predicciones_calidad (
   id UUID PRIMARY KEY,
   lote_id UUID NOT NULL,

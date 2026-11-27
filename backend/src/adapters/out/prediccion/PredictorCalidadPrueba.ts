@@ -34,11 +34,6 @@ function cargarModelo(): ModeloPrueba {
 
 const modelo = cargarModelo();
 
-/**
- * Coeficientes de la regresión logística y de la regresión lineal
- * entrenadas en notebooks/poc_calidad_prueba.py (semilla 42, 150/50).
- * El archivo modelo-prueba.json es esa exportación. No certifica la taza.
- */
 export class PredictorCalidadPrueba implements PredictorCalidadPort {
   async predecir(entrada: EntradaPrediccionCalidad): Promise<ResultadoPredictorCalidad> {
     const clase = vector(entrada, modelo.media, modelo.escala, modelo.variedades, modelo.metodos);

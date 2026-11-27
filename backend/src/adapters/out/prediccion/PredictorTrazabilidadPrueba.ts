@@ -26,7 +26,6 @@ function cargarModelo(): ModeloTrazabilidad {
 
 const modelo = cargarModelo();
 
-/** Coeficientes de la PoC RF-IA-02. No autoriza la exportación del lote. */
 export class PredictorTrazabilidadPrueba implements PredictorTrazabilidadPort {
   async predecir(entrada: EntradaPredictorTrazabilidad): Promise<ResultadoPredictorTrazabilidad> {
     const valores = [

@@ -5,10 +5,6 @@ type Fila = Record<string, unknown>;
 
 const NOMBRE = /^[a-z_][a-z0-9_]*$/;
 
-/**
- * Única frase SQL del backend: invoca una función ya definida en PostgreSQL.
- * Los adaptadores pasan el nombre y los argumentos. La consulta vive en la migración.
- */
 export async function invocar(cliente: Cliente, funcion: string, parametros: unknown[] = []): Promise<QueryResult> {
   if (!NOMBRE.test(funcion)) {
     throw new Error('La función de base de datos no es válida.');

@@ -2,10 +2,6 @@ import { AreaHectareas } from '../valueobjects/AreaHectareas';
 import { Coordenadas } from '../valueobjects/Coordenadas';
 import { ValidationError } from '../errors/DomainError';
 
-/**
- * Límite 1–6000 m s. n. m.: decisión de diseño del PMV1 para rechazar
- * altitudes físicamente imposibles. No restringe el rango de Chanchamayo.
- */
 const ALTITUD_MAXIMA = 6000;
 
 export class Parcela {

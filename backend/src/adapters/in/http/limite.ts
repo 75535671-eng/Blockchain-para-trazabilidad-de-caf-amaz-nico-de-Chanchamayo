@@ -1,9 +1,5 @@
 import { NextFunction, Request, Response } from 'express';
 
-/**
- * Limita intentos por un campo del cuerpo, no por la IP del proxy.
- * Así un alojamiento compartido no junta a todos los usuarios en un solo cupo.
- */
 export function limitePorCampo(campo: string, maximo: number, ventanaMs: number) {
   const marcas = new Map<string, number[]>();
   return (req: Request, res: Response, next: NextFunction): void => {
