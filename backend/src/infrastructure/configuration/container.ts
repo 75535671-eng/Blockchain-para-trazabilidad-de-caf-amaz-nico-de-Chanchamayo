@@ -12,7 +12,7 @@ import {
   PostgresSolicitudRegistroRepository,
   PostgresUsuarioRepository,
 } from '../../adapters/out/persistence/PostgresRepositories';
-import { CadenaPruebaAnclaje } from '../../adapters/out/anclaje/CadenaPruebaAnclaje';
+import { crearAnclajeIntegridad } from '../../adapters/out/anclaje/crearAnclajeIntegridad';
 import { PostgresEventoTrazabilidadRepository } from '../../adapters/out/persistence/PostgresEventoRepository';
 import { PostgresReferenciaAnclajeRepository } from '../../adapters/out/persistence/PostgresReferenciaAnclajeRepository';
 import { PostgresPrediccionCalidadRepository } from '../../adapters/out/persistence/PostgresPrediccionRepository';
@@ -87,7 +87,7 @@ export function createProductionContainer(config = leerConfig()): AppContainer {
   const analisis = new PostgresAnalisisLoteRepository(pool);
   const eventos = new PostgresEventoTrazabilidadRepository(pool);
   const referencias = new PostgresReferenciaAnclajeRepository(pool);
-  const cadena = CadenaPruebaAnclaje.conReferencias(pool);
+  const cadena = crearAnclajeIntegridad(pool);
   const predicciones = new PostgresPrediccionCalidadRepository(pool);
   const predictor = new PredictorCalidadPrueba();
   const solicitudes = new PostgresSolicitudRegistroRepository(pool);

@@ -9,6 +9,8 @@
     "test": "vitest run",
     "lint": "eslint src tests",
     "seed": "tsx src/infrastructure/configuration/seed.ts",
+    "seed:demo": "node scripts/cargar-datos-prueba.mjs",
+    "anclar:pendientes": "tsx scripts/anclar-eventos-pendientes.ts",
     "db:local": "node scripts/postgres-local.mjs"
   },
   "dependencies": {
@@ -16,6 +18,7 @@
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
     "embedded-postgres": "^18.4.0-beta.17",
+    "ethers": "^6.17.0",
     "express": "^4.21.2",
     "jsonwebtoken": "^9.0.2",
     "pg": "^8.23.1",
